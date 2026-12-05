@@ -1,0 +1,32 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>オリジナル問題(本アプリ作成) 新出題範囲 10「ある会社は、利用者の依頼に応じて社内の文書管理システムか…」｜セキュ帖</title><meta name="description" content="ある会社は、利用者の依頼に応じて社内の文書管理システムから文書を探して要約する AIエージェントを導入する。文書を読むための拡張機能には市販の物を使う予定だが、この拡張機能は文書の読取りだけでなく変更・削除の機能も持ち、…"><link rel="canonical" href="https://example.github.io/sekucho/q/org-2026-10.html">
+<style>body{font-family:system-ui,-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;max-width:760px;margin:0 auto;padding:16px;line-height:1.85;color:#1d2422;background:#fbfcfb}
+header{border-bottom:2px solid #2f7a5f;padding-bottom:8px;margin-bottom:16px}header a{color:#2f7a5f;text-decoration:none;font-weight:700}
+h1{font-size:20px;line-height:1.5}h2{font-size:17px;border-left:4px solid #2f7a5f;padding-left:8px;margin-top:28px}
+.meta{font-size:13px;color:#5b6763}.q{background:#fff;border:1px solid #dfe5e2;border-radius:8px;padding:4px 16px}
+ol.c{list-style:none;padding:0}ol.c li{background:#fff;border:1px solid #dfe5e2;border-radius:8px;padding:10px 12px;margin:8px 0}
+ol.c b{display:inline-block;width:1.8em;color:#2f7a5f}
+details{background:#eef6f2;border-radius:8px;padding:10px 14px;margin:16px 0}summary{cursor:pointer;font-weight:700;color:#2f7a5f}
+.ok{font-weight:700;font-size:18px}.mine{border-left:3px solid #c98b2b;padding-left:10px}.mine h3{font-size:14px;color:#8a5b12;margin:8px 0 0}
+table{border-collapse:collapse;width:100%;font-size:14px}td,th{border:1px solid #dfe5e2;padding:6px 8px;text-align:left;vertical-align:top}
+nav.pn{display:flex;justify-content:space-between;gap:8px;margin:24px 0;font-size:14px}a{color:#1c6fb5}
+.src{font-size:13px;color:#5b6763;border-top:1px solid #dfe5e2;margin-top:24px;padding-top:8px}
+footer{font-size:12px;color:#5b6763;margin-top:40px;border-top:1px solid #dfe5e2;padding-top:12px}
+.app{background:#fff7e6;border:1px solid #f0d9a8;border-radius:8px;padding:10px 14px;font-size:14px}</style><script type="application/ld+json">{"@context":"https://schema.org","@type":"Quiz","name":"オリジナル問題(本アプリ作成) 新出題範囲 10","about":"セキュリティ実装技術・評価","hasPart":[{"@type":"Question","name":"ある会社は、利用者の依頼に応じて社内の文書管理システムから文書を探して要約する AIエージェントを導入する。文書を読むための拡張機能には市販の物を使う予定だが、この拡張機能は文書の読取りだけでなく変更・削除の機能も持ち、文書管理システムには全ての文書を変更・削除できる管理者のアカウントで接続する設定になっている。AI エージェントに過剰な機能や権限を与えるリスクへの対策として、最も適切なものはどれ","eduQuestionType":"Multiple choice","acceptedAnswer":{"@type":"Answer","text":"読取りの機能だけを持つ拡張機能に替え、依頼した利用者本人の権限で、必要最小限の範囲だけを読み取れるように接続する。"}}]}</script></head>
+<body><header><a href="../index.html">セキュ帖 情報セキュリティマネジメント過去問</a></header>
+<p class="meta">オリジナル問題(セキュ帖作成・新しい出題範囲) ・ <a href="../ex/org-2026.html">この回の問題一覧</a> ・ 分類: <a href="../cat/26.html">セキュリティ実装技術・評価</a></p>
+<h1>オリジナル問題(本アプリ作成) 新出題範囲 10</h1>
+<div class="q"><p>ある会社は、利用者の依頼に応じて社内の文書管理システムから文書を探して要約する AIエージェントを導入する。文書を読むための拡張機能には市販の物を使う予定だが、この拡張機能は文書の読取りだけでなく変更・削除の機能も持ち、文書管理システムには全ての文書を変更・削除できる管理者のアカウントで接続する設定になっている。AI エージェントに過剰な機能や権限を与えるリスクへの対策として、最も適切なものはどれか。</p></div>
+<ol class="c"><li><b>ア</b>AI エージェントへの指示文(システムプロンプト)に「文書を変更・削除してはならない」と書いておき、拡張機能と接続の設定はそのままにする。</li><li><b>イ</b>AI エージェントが作業を最後まで自動で終えられるように、文書を削除する前に利用者の確認を求める処理を省く。</li><li><b>ウ</b>利用者ごとの認証をやめ、全ての利用者の依頼を、共通の管理者のアカウントで実行する。</li><li><b>エ</b>読取りの機能だけを持つ拡張機能に替え、依頼した利用者本人の権限で、必要最小限の範囲だけを読み取れるように接続する。</li></ol>
+<details><summary>正解と解説を見る</summary>
+<p class="ok">正解: エ</p>
+<div class="mine"><h3>解説(セキュ帖)</h3><p>AI エージェント(LLM エージェント)に、目的に必要のない機能・権限・自律性を与えていると、プロンプトインジェクションや AI の誤った出力をきっかけに、害のある操作が行われてしまう。OWASP Top 10 for LLM Applications 2025 はこれを LLM06「過剰なエージェンシー(Excessive Agency)」と呼び、対策として、拡張機能とその機能を必要最小限にする、接続先のシステムでの権限を必要最小限にする、利用者本人の権限(利用者のコンテキスト)で実行する、影響の大きい操作は人が承認する、許可の判断を LLM に任せず接続先のシステム側で行う、などを挙げている。</p><table><tr><th>ア</th><td>OWASP は、操作を許可するかどうかの判断を LLM に任せず、接続先のシステム側で認可を行うことを求めている。指示文に書くだけでは、プロンプトインジェクションや誤った出力で破られるおそれがある。</td></tr><tr><th>イ</th><td>OWASP は、影響の大きい操作の前に人が承認する仕組み(ヒューマンインザループ)を求めている。確認を省くのは、過剰な自律性を与えることになる。</td></tr><tr><th>ウ</th><td>OWASP は、利用者の代わりに行う操作を、その利用者本人のコンテキストで、必要最小限の権限で実行することを求めている。共通の管理者のアカウントは、過剰な権限にあたる。</td></tr><tr><th>エ</th><td>正解。機能(読取りだけ)と権限(本人の権限・必要最小限)の両方を絞る対策。</td></tr></table></div>
+</details>
+<p class="meta">根拠にした資料:</p><ul class="meta"><li><a href="https://genai.owasp.org/llmrisk/llm062025-excessive-agency/" rel="nofollow">OWASP Top 10 for LLM Applications 2025 LLM06 Excessive Agency</a></li></ul>
+
+
+<p class="src">この問題はセキュ帖が独自に作成したもので、IPA の試験問題ではありません。</p>
+<nav class="pn"><span><a href="org-2026-09.html">← 前の問題</a></span><span></span></nav>
+<p class="app"><a href="../app/index.html">ブラウザで解く「セキュ帖」</a>(登録なし)なら、間違えた問題だけを繰り返し、本番と同じ形式(科目A 48 問+科目B 12 問・120 分)の模擬試験も 1 回無料で解けます。記録はこの端末のブラウザに残ります。</p>
+<footer>セキュ帖は IPA(独立行政法人 情報処理推進機構)とは関係のない個人が作成しています。収録の過去問題は IPA が無料で公開しているもので、解説はセキュ帖が作成したものです。問題の誤りの報告: (公開前に設定)<br>
+<a href="../index.html">トップ</a></footer></body></html>

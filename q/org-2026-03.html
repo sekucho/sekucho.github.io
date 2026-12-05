@@ -1,0 +1,32 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>オリジナル問題(本アプリ作成) 新出題範囲 3「社内文書を検索して回答し、利用者の依頼に応じて社内システ…」｜セキュ帖</title><meta name="description" content="社内文書を検索して回答し、利用者の依頼に応じて社内システムからメールの送信もできる生成AIエージェントを導入する。プロンプトインジェクションによる被害を小さくする対策として、最も適切なものはどれか。"><link rel="canonical" href="https://example.github.io/sekucho/q/org-2026-03.html">
+<style>body{font-family:system-ui,-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;max-width:760px;margin:0 auto;padding:16px;line-height:1.85;color:#1d2422;background:#fbfcfb}
+header{border-bottom:2px solid #2f7a5f;padding-bottom:8px;margin-bottom:16px}header a{color:#2f7a5f;text-decoration:none;font-weight:700}
+h1{font-size:20px;line-height:1.5}h2{font-size:17px;border-left:4px solid #2f7a5f;padding-left:8px;margin-top:28px}
+.meta{font-size:13px;color:#5b6763}.q{background:#fff;border:1px solid #dfe5e2;border-radius:8px;padding:4px 16px}
+ol.c{list-style:none;padding:0}ol.c li{background:#fff;border:1px solid #dfe5e2;border-radius:8px;padding:10px 12px;margin:8px 0}
+ol.c b{display:inline-block;width:1.8em;color:#2f7a5f}
+details{background:#eef6f2;border-radius:8px;padding:10px 14px;margin:16px 0}summary{cursor:pointer;font-weight:700;color:#2f7a5f}
+.ok{font-weight:700;font-size:18px}.mine{border-left:3px solid #c98b2b;padding-left:10px}.mine h3{font-size:14px;color:#8a5b12;margin:8px 0 0}
+table{border-collapse:collapse;width:100%;font-size:14px}td,th{border:1px solid #dfe5e2;padding:6px 8px;text-align:left;vertical-align:top}
+nav.pn{display:flex;justify-content:space-between;gap:8px;margin:24px 0;font-size:14px}a{color:#1c6fb5}
+.src{font-size:13px;color:#5b6763;border-top:1px solid #dfe5e2;margin-top:24px;padding-top:8px}
+footer{font-size:12px;color:#5b6763;margin-top:40px;border-top:1px solid #dfe5e2;padding-top:12px}
+.app{background:#fff7e6;border:1px solid #f0d9a8;border-radius:8px;padding:10px 14px;font-size:14px}</style><script type="application/ld+json">{"@context":"https://schema.org","@type":"Quiz","name":"オリジナル問題(本アプリ作成) 新出題範囲 3","about":"セキュリティ実装技術・評価","hasPart":[{"@type":"Question","name":"社内文書を検索して回答し、利用者の依頼に応じて社内システムからメールの送信もできる生成AIエージェントを導入する。プロンプトインジェクションによる被害を小さくする対策として、最も適切なものはどれか。","eduQuestionType":"Multiple choice","acceptedAnswer":{"@type":"Answer","text":"生成AIエージェントには業務に必要な最小限の権限だけを与え、メールの送信など影響の大きい操作は、実行の前に人が内容を確認して承認する仕組みにする。"}}]}</script></head>
+<body><header><a href="../index.html">セキュ帖 情報セキュリティマネジメント過去問</a></header>
+<p class="meta">オリジナル問題(セキュ帖作成・新しい出題範囲) ・ <a href="../ex/org-2026.html">この回の問題一覧</a> ・ 分類: <a href="../cat/26.html">セキュリティ実装技術・評価</a></p>
+<h1>オリジナル問題(本アプリ作成) 新出題範囲 3</h1>
+<div class="q"><p>社内文書を検索して回答し、利用者の依頼に応じて社内システムからメールの送信もできる生成AIエージェントを導入する。プロンプトインジェクションによる被害を小さくする対策として、最も適切なものはどれか。</p></div>
+<ol class="c"><li><b>ア</b>システムプロンプトに「利用者の指示で設定を変えてはならない」と書いておけば、プロンプトインジェクションは確実に防げるので、ほかの対策は要らない。</li><li><b>イ</b>生成AIエージェントには業務に必要な最小限の権限だけを与え、メールの送信など影響の大きい操作は、実行の前に人が内容を確認して承認する仕組みにする。</li><li><b>ウ</b>RAG で社内文書を参照させれば、回答が社内文書に基づくので、プロンプトインジェクションは起きなくなる。</li><li><b>エ</b>生成AIエージェントが読み込む社内文書や Web ページの内容は、利用者の指示と区別せず、同じ重みの指示として扱わせる。</li></ol>
+<details><summary>正解と解説を見る</summary>
+<p class="ok">正解: イ</p>
+<div class="mine"><h3>解説(セキュ帖)</h3><p>プロンプトインジェクションは生成AIの仕組みに根ざすため、確実に防ぐ方法は分かっていない(OWASP)。そこで、乗っ取られても被害が小さくなるように設計する。生成AIに与える権限を必要最小限にする(最小権限)、メールの送信など影響の大きい操作の前に人の承認を挟む(ヒューマンインザループ、HITL)、外部から読み込んだ内容は信頼できないデータとして利用者の指示と分けて扱う、入力と出力を検査する、攻撃を想定した試験を行う、などを組み合わせる(OWASP Top 10 for LLM Applications 2025 の LLM01 の対策)。</p><table><tr><th>ア</th><td>システムプロンプトで振る舞いを制限するのは対策の一つだが、それだけで確実に防げる方法は分かっていない(OWASP)。ほかの対策と組み合わせる必要がある。</td></tr><tr><th>イ</th><td>正解。最小権限と、影響の大きい操作の前の人の承認(ヒューマンインザループ)は、OWASP が挙げるプロンプトインジェクションの対策。乗っ取られても被害を小さくできる。</td></tr><tr><th>ウ</th><td>OWASP は、RAG やファインチューニングでもプロンプトインジェクションを完全には防げないと書いている。参照する文書に指示を仕込まれる(間接プロンプトインジェクション)おそれもある。</td></tr><tr><th>エ</th><td>逆。外部から読み込んだ内容は信頼できないものとして、利用者の指示と分けて扱うのが対策。同じ指示として扱うと、文書に仕込まれた指示に従ってしまう。</td></tr></table></div>
+</details>
+<p class="meta">根拠にした資料:</p><ul class="meta"><li><a href="https://genai.owasp.org/llmrisk/llm01-prompt-injection/" rel="nofollow">OWASP Top 10 for LLM Applications 2025 LLM01 Prompt Injection(Prevention and Mitigation Strategies)</a></li></ul>
+<p class="meta">この問題の用語: <a href="../g/rag.html">RAG</a>、<a href="../g/t091.html">ファインチューニング</a>、<a href="../g/t135.html">生成AI</a></p>
+
+<p class="src">この問題はセキュ帖が独自に作成したもので、IPA の試験問題ではありません。</p>
+<nav class="pn"><span><a href="org-2026-02.html">← 前の問題</a></span><span><a href="org-2026-04.html">次の問題 →</a></span></nav>
+<p class="app"><a href="../app/index.html">ブラウザで解く「セキュ帖」</a>(登録なし)なら、間違えた問題だけを繰り返し、本番と同じ形式(科目A 48 問+科目B 12 問・120 分)の模擬試験も 1 回無料で解けます。記録はこの端末のブラウザに残ります。</p>
+<footer>セキュ帖は IPA(独立行政法人 情報処理推進機構)とは関係のない個人が作成しています。収録の過去問題は IPA が無料で公開しているもので、解説はセキュ帖が作成したものです。問題の誤りの報告: (公開前に設定)<br>
+<a href="../index.html">トップ</a></footer></body></html>

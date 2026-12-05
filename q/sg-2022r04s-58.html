@@ -1,0 +1,32 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>令和4年度 情報セキュリティマネジメント サンプル問題 科目B 問58「国内外に複数の子会社をもつ A 社では、インターネットに…」｜セキュ帖</title><meta name="description" content="国内外に複数の子会社をもつ A 社では、インターネットに公開する Web サイトについて、A 社グループの脆弱性診断基準(以下、A 社グループ基準という)を設けている。A 社の子会社である B 社は、会員向けに製品を販売…"><link rel="canonical" href="https://example.github.io/sekucho/q/sg-2022r04s-58.html">
+<style>body{font-family:system-ui,-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;max-width:760px;margin:0 auto;padding:16px;line-height:1.85;color:#1d2422;background:#fbfcfb}
+header{border-bottom:2px solid #2f7a5f;padding-bottom:8px;margin-bottom:16px}header a{color:#2f7a5f;text-decoration:none;font-weight:700}
+h1{font-size:20px;line-height:1.5}h2{font-size:17px;border-left:4px solid #2f7a5f;padding-left:8px;margin-top:28px}
+.meta{font-size:13px;color:#5b6763}.q{background:#fff;border:1px solid #dfe5e2;border-radius:8px;padding:4px 16px}
+ol.c{list-style:none;padding:0}ol.c li{background:#fff;border:1px solid #dfe5e2;border-radius:8px;padding:10px 12px;margin:8px 0}
+ol.c b{display:inline-block;width:1.8em;color:#2f7a5f}
+details{background:#eef6f2;border-radius:8px;padding:10px 14px;margin:16px 0}summary{cursor:pointer;font-weight:700;color:#2f7a5f}
+.ok{font-weight:700;font-size:18px}.mine{border-left:3px solid #c98b2b;padding-left:10px}.mine h3{font-size:14px;color:#8a5b12;margin:8px 0 0}
+table{border-collapse:collapse;width:100%;font-size:14px}td,th{border:1px solid #dfe5e2;padding:6px 8px;text-align:left;vertical-align:top}
+nav.pn{display:flex;justify-content:space-between;gap:8px;margin:24px 0;font-size:14px}a{color:#1c6fb5}
+.src{font-size:13px;color:#5b6763;border-top:1px solid #dfe5e2;margin-top:24px;padding-top:8px}
+footer{font-size:12px;color:#5b6763;margin-top:40px;border-top:1px solid #dfe5e2;padding-top:12px}
+.app{background:#fff7e6;border:1px solid #f0d9a8;border-radius:8px;padding:10px 14px;font-size:14px}</style><script type="application/ld+json">{"@context":"https://schema.org","@type":"Quiz","name":"令和4年度 情報セキュリティマネジメント サンプル問題 科目B 問58","about":"セキュリティ管理","hasPart":[{"@type":"Question","name":"国内外に複数の子会社をもつ A 社では、インターネットに公開する Web サイトについて、A 社グループの脆弱性診断基準(以下、A 社グループ基準という)を設けている。A 社の子会社である B 社は、会員向けに製品を販売する Web サイト(以下、B 社サイトという)を運営している。B 社サイトは、会員だけが B 社の製品やサービスを検索できる。会員の氏名、メールアドレスなどの会員情報も管理してい","eduQuestionType":"Multiple choice","acceptedAnswer":{"@type":"Answer","text":"(二)、(三)、(四)"}}]}</script></head>
+<body><header><a href="../index.html">セキュ帖 情報セキュリティマネジメント過去問</a></header>
+<p class="meta">令和4年度 情報セキュリティマネジメント試験 サンプル問題 ・ <a href="../ex/sg-2022r04s.html">この回の問題一覧</a></p>
+<h1>令和4年度 情報セキュリティマネジメント サンプル問題 科目B 問58</h1>
+<div class="q"><p>国内外に複数の子会社をもつ A 社では、インターネットに公開する Web サイトについて、A 社グループの脆弱性診断基準(以下、A 社グループ基準という)を設けている。A 社の子会社である B 社は、会員向けに製品を販売する Web サイト(以下、B 社サイトという)を運営している。B 社サイトは、会員だけが B 社の製品やサービスを検索できる。会員の氏名、メールアドレスなどの会員情報も管理している。</p><p>B 社では、11 月に情報セキュリティ活動の一環として、A 社グループ基準を基に自己点検を実施し、その結果を表 1 のとおりまとめた。</p><p>〔表 1 B 社自己点検結果(抜粋)〕</p><p>(一) Web アプリケーションプログラム(以下、Web アプリという)に対する脆弱性診断の実施</p><p>  A 社グループ基準: インターネットに公開している Web サイトについて、Web アプリの新規開発時、及び機能追加時に行う。機能追加などの変更がない場合でも、年 1 回以上行う。</p><p>  点検結果: 3 年前に B 社サイトをリリースする 1 か月前に、Web アプリに対する脆弱性診断を行った。リリース以降は実施していない。3 年前の脆弱性診断では、軽微な脆弱性が 2 件検出された。</p><p>(二) OS 及びミドルウェアに対する脆弱性診断の実施</p><p>  A 社グループ基準: インターネットに公開している Web サイトについて、年 1 回以上行う。</p><p>  点検結果: 毎年 4 月及び 10 月に、B 社サイトに対して行っている。今年 4 月の脆弱性診断では、脆弱性が 3 件検出された。</p><p>(三) 脆弱性診断結果の報告</p><p>  A 社グループ基準: Web アプリ、OS 及びミドルウェアに対する脆弱性診断を行った場合、その結果を、診断後 2 か月以内に各社の情報セキュリティ委員会に報告する。</p><p>  点検結果: 3 年前に Web アプリに対する脆弱性診断を行った 2 週間後に、結果を情報セキュリティ委員会に報告した。OS 及びミドルウェアに対する脆弱性診断の結果は、4 月と 10 月それぞれの月末の情報セキュリティ委員会に報告した。</p><p>(四) 脆弱性診断結果の対応</p><p>  A 社グループ基準: Web アプリ、OS 及びミドルウェアに対する脆弱性診断で、脆弱性が発見された場合、緊急を要する脆弱性については、速やかに対応し、その他の脆弱性については、診断後、1 か月以内に対応する。指定された期限までの対応が困難な場合、対応の時期を明確にし、最高情報セキュリティ責任者(CISO)の承認を得る。</p><p>  点検結果: 3 年前に検出した Web アプリの脆弱性 2 件について、B 社サイトのリリースの 1 週間前に対応した。今年 4 月に検出した OS 及びミドルウェアに対する脆弱性のうち、2 件は翌日に対応した。残り 1 件は、恒久的な対策は来年 1 月の B 社サイトの更改時に対応するものとし、それまでは、設定変更による暫定対策をとるという対応計画について、脆弱性診断の 10 日後に CISO の承認を得た。</p><p>設問 表 1 中の自己点検の結果のうち、A 社グループ基準を満たす項番だけを全て挙げた組合せを、解答群の中から選べ。</p></div>
+<ol class="c"><li><b>ア</b>(一)、(二)</li><li><b>イ</b>(一)、(二)、(三)</li><li><b>ウ</b>(一)、(二)、(三)、(四)</li><li><b>エ</b>(一)、(二)、(四)</li><li><b>オ</b>(一)、(三)、(四)</li><li><b>カ</b>(一)、(四)</li><li><b>キ</b>(二)、(三)</li><li><b>ク</b>(二)、(三)、(四)</li><li><b>ケ</b>(三)、(四)</li></ol>
+<details><summary>正解と解説を見る</summary>
+<p class="ok">正解: ク</p>
+<div class="mine"><h3>解説(セキュ帖)</h3><p>項番ごとに基準と比べる。</p><p>(一) Web アプリの診断は『変更が無くても年 1 回以上』。リリース後 3 年間していないので満たさない。</p><p>(二) OS・ミドルウェアの診断は年 1 回以上。年 2 回(4 月・10 月)なので満たす。</p><p>(三) 報告は診断後 2 か月以内。Web アプリは 2 週間後、OS 等は診断の月の月末なので満たす。</p><p>(四) 対応は 1 か月以内、無理なら時期を決めて CISO の承認。Web アプリの 2 件は診断(リリース 1 か月前)の約 3 週間後に対応。OS 等の 2 件は翌日、残り 1 件は来年 1 月と時期を決めて 10 日後に CISO の承認を得ているので満たす。</p><p>よって (二)(三)(四)。</p><table><tr><th>ア</th><td>(一) は年 1 回以上の診断をしていないので満たさない。</td></tr><tr><th>イ</th><td>(一) は満たさない。</td></tr><tr><th>ウ</th><td>(一) は満たさない。</td></tr><tr><th>エ</th><td>(一) は満たさない。(三) も満たしている。</td></tr><tr><th>オ</th><td>(一) は満たさない。(二) も満たしている。</td></tr><tr><th>カ</th><td>(一) は満たさない。</td></tr><tr><th>キ</th><td>(四) も、期限内の対応と CISO の承認で満たしている。</td></tr><tr><th>ク</th><td>正解。(二)(三)(四) が基準を満たし、(一) だけが満たさない。</td></tr><tr><th>ケ</th><td>(二) も年 2 回の診断で満たしている。</td></tr></table></div>
+</details>
+
+
+
+<p class="src">出典: 令和4年度 情報セキュリティマネジメント試験 サンプル問題 科目B 問58(独立行政法人 情報処理推進機構 IPA)を基に作成。句読点などの表記を改めています。図・表は文章に書き直しています。問題は IPA が Web サイトで無料で公開しているものです。 IPA の公開ページ: <a href="https://www.ipa.go.jp/shiken/mondai-kaiotu/index.html" rel="nofollow">過去問題</a></p>
+<nav class="pn"><span><a href="sg-2022r04s-57.html">← 前の問題</a></span><span><a href="sg-2022r04s-59.html">次の問題 →</a></span></nav>
+<p class="app"><a href="../app/index.html">ブラウザで解く「セキュ帖」</a>(登録なし)なら、間違えた問題だけを繰り返し、本番と同じ形式(科目A 48 問+科目B 12 問・120 分)の模擬試験も 1 回無料で解けます。記録はこの端末のブラウザに残ります。</p>
+<footer>セキュ帖は IPA(独立行政法人 情報処理推進機構)とは関係のない個人が作成しています。収録の過去問題は IPA が無料で公開しているもので、解説はセキュ帖が作成したものです。問題の誤りの報告: (公開前に設定)<br>
+<a href="../index.html">トップ</a></footer></body></html>

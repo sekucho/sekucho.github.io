@@ -1,0 +1,32 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>令和7年度 情報セキュリティマネジメント 公開問題 科目B 問14「A 社は、従業員 300 名の部品メーカーである。A 社…」｜セキュ帖</title><meta name="description" content="A 社は、従業員 300 名の部品メーカーである。A 社ではこれまで、業務に必要なファイルを他社との間で受け渡す場合には電子メール(以下、メールという)を利用してきた。最近になって、取引先の B 社から、ファイルの受渡し…"><link rel="canonical" href="https://example.github.io/sekucho/q/sg-2025r07-14.html">
+<style>body{font-family:system-ui,-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;max-width:760px;margin:0 auto;padding:16px;line-height:1.85;color:#1d2422;background:#fbfcfb}
+header{border-bottom:2px solid #2f7a5f;padding-bottom:8px;margin-bottom:16px}header a{color:#2f7a5f;text-decoration:none;font-weight:700}
+h1{font-size:20px;line-height:1.5}h2{font-size:17px;border-left:4px solid #2f7a5f;padding-left:8px;margin-top:28px}
+.meta{font-size:13px;color:#5b6763}.q{background:#fff;border:1px solid #dfe5e2;border-radius:8px;padding:4px 16px}
+ol.c{list-style:none;padding:0}ol.c li{background:#fff;border:1px solid #dfe5e2;border-radius:8px;padding:10px 12px;margin:8px 0}
+ol.c b{display:inline-block;width:1.8em;color:#2f7a5f}
+details{background:#eef6f2;border-radius:8px;padding:10px 14px;margin:16px 0}summary{cursor:pointer;font-weight:700;color:#2f7a5f}
+.ok{font-weight:700;font-size:18px}.mine{border-left:3px solid #c98b2b;padding-left:10px}.mine h3{font-size:14px;color:#8a5b12;margin:8px 0 0}
+table{border-collapse:collapse;width:100%;font-size:14px}td,th{border:1px solid #dfe5e2;padding:6px 8px;text-align:left;vertical-align:top}
+nav.pn{display:flex;justify-content:space-between;gap:8px;margin:24px 0;font-size:14px}a{color:#1c6fb5}
+.src{font-size:13px;color:#5b6763;border-top:1px solid #dfe5e2;margin-top:24px;padding-top:8px}
+footer{font-size:12px;color:#5b6763;margin-top:40px;border-top:1px solid #dfe5e2;padding-top:12px}
+.app{background:#fff7e6;border:1px solid #f0d9a8;border-radius:8px;padding:10px 14px;font-size:14px}</style><script type="application/ld+json">{"@context":"https://schema.org","@type":"Quiz","name":"令和7年度 情報セキュリティマネジメント 公開問題 科目B 問14","about":"セキュリティ管理","hasPart":[{"@type":"Question","name":"A 社は、従業員 300 名の部品メーカーである。A 社ではこれまで、業務に必要なファイルを他社との間で受け渡す場合には電子メール(以下、メールという)を利用してきた。最近になって、取引先の B 社から、ファイルの受渡しについては、C サービスというクラウドストレージサービスを利用して欲しいとの要請を受けた。図 1 は、C サービスを利用した場合のファイル受渡しの流れである。\n\n〔図 1 ファイル","eduQuestionType":"Multiple choice","acceptedAnswer":{"@type":"Answer","text":"a1: (一) / a2: (四) / a3: (三)"}}]}</script></head>
+<body><header><a href="../index.html">セキュ帖 情報セキュリティマネジメント過去問</a></header>
+<p class="meta">令和7年度 情報セキュリティマネジメント試験 公開問題 ・ <a href="../ex/sg-2025r07.html">この回の問題一覧</a></p>
+<h1>令和7年度 情報セキュリティマネジメント 公開問題 科目B 問14</h1>
+<div class="q"><p>A 社は、従業員 300 名の部品メーカーである。A 社ではこれまで、業務に必要なファイルを他社との間で受け渡す場合には電子メール(以下、メールという)を利用してきた。最近になって、取引先の B 社から、ファイルの受渡しについては、C サービスというクラウドストレージサービスを利用して欲しいとの要請を受けた。図 1 は、C サービスを利用した場合のファイル受渡しの流れである。</p><p>〔図 1 ファイル受渡しの流れ〕</p><p>1 ファイルの送信者は、受信者に渡したいファイルを C サービス上にアップロードする。アップロードされたファイルは、C サービス上では暗号化されて保存される。</p><p>2 ファイルの送信者は、受信者をメールアドレスで指定して、ファイルのアクセス権を付与する。アクセス権の付与や取消しはいつでも行える。</p><p>3 受信者にアクセス権が付与されると、ファイルのダウンロード用 URL が生成され、指定されたメールアドレスにメールで通知される。なお、URL には推測困難な文字列が含まれている。</p><p>4 受信者が、メールに記載された URL にアクセスして自身のメールアドレスを入力すると、復号されたファイルがダウンロードされる。</p><p>5 ファイルがダウンロードされると、送信者の利用者 ID、アップロード日時、ファイル名、ファイルのダウンロード用 URL、ダウンロードの際のアクセス元 IP アドレス、4 で入力したメールアドレス及びダウンロード日時がログに記録される。</p><p>6 送信者は、自身のアップロードしたファイルについて、ダウンロードのログを確認できる。</p><p>注記 C サービスとの通信には HTTPS(HTTP over TLS)が用いられている。</p><p>そこで A 社では、C サービスを利用した場合のリスクを評価するために、検討会を開催した。検討会において、情報セキュリティリーダーの D 主任は、次のとおり説明した。</p><p>「C サービスを利用することによって、情報漏えいのリスクを低減でき、さらに情報漏えいの有無も確認できる。具体的には、ファイルの送信者は、誤ったメールアドレスを指定してメールを送信してしまった場合に、誤りに気付いた時点で、すぐに [a1] を行うことができる。次に、ファイルが [a2] されていないことがログによって確認できれば、[a3] していないと判断することができる。」</p><p>設問 本文中の [a1]〜[a3] に入れる次の字句の組合せはどれか。解答群のうち、最も適切なものを選べ。</p><p>(一) アクセス権の取消し</p><p>(二) アップロード</p><p>(三) 情報漏えい</p><p>(四) ダウンロード</p><p>(五) メールで通知</p><p>(六) メールに記載された URL に受信者はまだアクセス</p></div>
+<ol class="c"><li><b>ア</b>a1: (一) / a2: (二) / a3: (三)</li><li><b>イ</b>a1: (一) / a2: (二) / a3: (六)</li><li><b>ウ</b>a1: (一) / a2: (四) / a3: (三)</li><li><b>エ</b>a1: (一) / a2: (四) / a3: (六)</li><li><b>オ</b>a1: (五) / a2: (二) / a3: (三)</li><li><b>カ</b>a1: (五) / a2: (二) / a3: (六)</li><li><b>キ</b>a1: (五) / a2: (四) / a3: (三)</li><li><b>ク</b>a1: (五) / a2: (四) / a3: (六)</li></ol>
+<details><summary>正解と解説を見る</summary>
+<p class="ok">正解: ウ</p>
+<div class="mine"><h3>解説(セキュ帖)</h3><p>メールに直接添付すると、送った瞬間に相手の手元に渡ってしまい取り消せない。C サービスなら、宛先を間違えても気付いた時点で a1 = アクセス権の取消し(一)をすれば、以後は URL からダウンロードできない。</p><p>さらにログはダウンロードされたときに記録される(流れの 5)。誤った相手に a2 = ダウンロード(四)されていないとログで確かめられれば、a3 = 情報漏えい(三)していないと判断できる。</p><p>(六)「URL にまだアクセス」はひっかけ。ログはアクセスではなくダウンロードの時点で残るので、ログからアクセスの有無は言えず、文としてもつながらない。</p><table><tr><th>ア</th><td>a2 はアップロードではない。自分がアップロードしたのは当然で、漏えいの判断にならない。</td></tr><tr><th>イ</th><td>a2 はアップロードではなくダウンロード。a3 も情報漏えい。</td></tr><tr><th>ウ</th><td>正解。アクセス権の取消し → ダウンロードされていない → 情報漏えいしていない。</td></tr><tr><th>エ</th><td>a3 は情報漏えい。ログはダウンロードの時点で残り、URL へのアクセスは分からない。</td></tr><tr><th>オ</th><td>メールで通知しても誤送信は取り消せない。a1 はアクセス権の取消し。</td></tr><tr><th>カ</th><td>a1 はアクセス権の取消し、a2 はダウンロード、a3 は情報漏えい。</td></tr><tr><th>キ</th><td>a1 はメールで通知ではなく、アクセス権の取消し。</td></tr><tr><th>ク</th><td>a1 はアクセス権の取消し、a3 は情報漏えい。</td></tr></table></div>
+</details>
+
+<p class="meta">この問題の用語: <a href="../g/https.html">HTTPS</a></p>
+
+<p class="src">出典: 令和7年度 情報セキュリティマネジメント試験 公開問題 科目B 問14(独立行政法人 情報処理推進機構 IPA)を基に作成。句読点などの表記を改めています。図・表は文章に書き直しています。問題は IPA が Web サイトで無料で公開しているものです。 IPA の公開ページ: <a href="https://www.ipa.go.jp/shiken/mondai-kaiotu/sg_fe/koukai/index.html" rel="nofollow">情報セキュリティマネジメント試験 公開問題</a></p>
+<nav class="pn"><span><a href="sg-2025r07-13.html">← 前の問題</a></span><span><a href="sg-2025r07-15.html">次の問題 →</a></span></nav>
+<p class="app"><a href="../app/index.html">ブラウザで解く「セキュ帖」</a>(登録なし)なら、間違えた問題だけを繰り返し、本番と同じ形式(科目A 48 問+科目B 12 問・120 分)の模擬試験も 1 回無料で解けます。記録はこの端末のブラウザに残ります。</p>
+<footer>セキュ帖は IPA(独立行政法人 情報処理推進機構)とは関係のない個人が作成しています。収録の過去問題は IPA が無料で公開しているもので、解説はセキュ帖が作成したものです。問題の誤りの報告: (公開前に設定)<br>
+<a href="../index.html">トップ</a></footer></body></html>
