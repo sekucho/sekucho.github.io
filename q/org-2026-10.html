@@ -23,7 +23,7 @@ footer{font-size:12px;color:#5b6763;margin-top:40px;border-top:1px solid #dfe5e2
 <div class="mine"><h3>解説(セキュ帖)</h3><p>AI エージェント(LLM エージェント)に、目的に必要のない機能・権限・自律性を与えていると、プロンプトインジェクションや AI の誤った出力をきっかけに、害のある操作が行われてしまう。OWASP Top 10 for LLM Applications 2025 はこれを LLM06「過剰なエージェンシー(Excessive Agency)」と呼び、対策として、拡張機能とその機能を必要最小限にする、接続先のシステムでの権限を必要最小限にする、利用者本人の権限(利用者のコンテキスト)で実行する、影響の大きい操作は人が承認する、許可の判断を LLM に任せず接続先のシステム側で行う、などを挙げている。</p><table><tr><th>ア</th><td>OWASP は、操作を許可するかどうかの判断を LLM に任せず、接続先のシステム側で認可を行うことを求めている。指示文に書くだけでは、プロンプトインジェクションや誤った出力で破られるおそれがある。</td></tr><tr><th>イ</th><td>OWASP は、影響の大きい操作の前に人が承認する仕組み(ヒューマンインザループ)を求めている。確認を省くのは、過剰な自律性を与えることになる。</td></tr><tr><th>ウ</th><td>OWASP は、利用者の代わりに行う操作を、その利用者本人のコンテキストで、必要最小限の権限で実行することを求めている。共通の管理者のアカウントは、過剰な権限にあたる。</td></tr><tr><th>エ</th><td>正解。機能(読取りだけ)と権限(本人の権限・必要最小限)の両方を絞る対策。</td></tr></table></div>
 </details>
 <p class="meta">根拠にした資料:</p><ul class="meta"><li><a href="https://genai.owasp.org/llmrisk/llm062025-excessive-agency/" rel="nofollow">OWASP Top 10 for LLM Applications 2025 LLM06 Excessive Agency</a></li></ul>
-
+<p class="meta">この問題の用語: <a href="../g/g32082c44.html">プロンプトインジェクション</a></p>
 
 <p class="src">この問題はセキュ帖が独自に作成したもので、IPA の試験問題ではありません。</p>
 <nav class="pn"><span><a href="org-2026-09.html">← 前の問題</a></span><span></span></nav>
