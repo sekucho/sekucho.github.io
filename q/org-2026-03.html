@@ -23,7 +23,7 @@ footer{font-size:12px;color:#5b6763;margin-top:40px;border-top:1px solid #dfe5e2
 <div class="mine"><h3>解説(セキュ帖)</h3><p>プロンプトインジェクションは生成AIの仕組みに根ざすため、確実に防ぐ方法は分かっていない(OWASP)。そこで、乗っ取られても被害が小さくなるように設計する。生成AIに与える権限を必要最小限にする(最小権限)、メールの送信など影響の大きい操作の前に人の承認を挟む(ヒューマンインザループ、HITL)、外部から読み込んだ内容は信頼できないデータとして利用者の指示と分けて扱う、入力と出力を検査する、攻撃を想定した試験を行う、などを組み合わせる(OWASP Top 10 for LLM Applications 2025 の LLM01 の対策)。</p><table><tr><th>ア</th><td>システムプロンプトで振る舞いを制限するのは対策の一つだが、それだけで確実に防げる方法は分かっていない(OWASP)。ほかの対策と組み合わせる必要がある。</td></tr><tr><th>イ</th><td>正解。最小権限と、影響の大きい操作の前の人の承認(ヒューマンインザループ)は、OWASP が挙げるプロンプトインジェクションの対策。乗っ取られても被害を小さくできる。</td></tr><tr><th>ウ</th><td>OWASP は、RAG やファインチューニングでもプロンプトインジェクションを完全には防げないと書いている。参照する文書に指示を仕込まれる(間接プロンプトインジェクション)おそれもある。</td></tr><tr><th>エ</th><td>逆。外部から読み込んだ内容は信頼できないものとして、利用者の指示と分けて扱うのが対策。同じ指示として扱うと、文書に仕込まれた指示に従ってしまう。</td></tr></table></div>
 </details>
 <p class="meta">根拠にした資料:</p><ul class="meta"><li><a href="https://genai.owasp.org/llmrisk/llm01-prompt-injection/" rel="nofollow">OWASP Top 10 for LLM Applications 2025 LLM01 Prompt Injection(Prevention and Mitigation Strategies)</a></li></ul>
-<p class="meta">この問題の用語: <a href="../g/rag.html">RAG</a>、<a href="../g/t091.html">ファインチューニング</a>、<a href="../g/t135.html">生成AI</a></p>
+<p class="meta">この問題の用語: <a href="../g/rag.html">RAG</a>、<a href="../g/g2807275c.html">ファインチューニング</a>、<a href="../g/ga7d59e7c.html">生成AI</a></p>
 
 <p class="src">この問題はセキュ帖が独自に作成したもので、IPA の試験問題ではありません。</p>
 <nav class="pn"><span><a href="org-2026-02.html">← 前の問題</a></span><span><a href="org-2026-04.html">次の問題 →</a></span></nav>
