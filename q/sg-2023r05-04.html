@@ -20,15 +20,15 @@ footer{font-size:12px;color:#5b6763;margin-top:40px;border-top:1px solid #dfe5e2
 <h1>令和5年度 情報セキュリティマネジメント 公開問題 科目A 問4</h1>
 <div class="q"><p>暗号方式に関する記述のうち、適切なものはどれか。</p></div>
 <ol class="c"><li><b>ア</b>公開鍵暗号方式、共通鍵暗号方式ともに、大きな合成数の素因数分解が困難であることが安全性の根拠である。</li><li><b>イ</b>公開鍵暗号方式では原則としてセッションごとに異なる鍵を利用するが、共通鍵暗号方式では一度生成した鍵を複数のセッションに繰り返し利用する。</li><li><b>ウ</b>公開鍵暗号方式は仕様が標準化されているが、共通鍵暗号方式はベンダーによる独自の仕様で実装されることが一般的である。</li><li><b>エ</b>大量のデータを短い時間で暗号化する場合には、公開鍵暗号方式よりも共通鍵暗号方式が適している。</li></ol>
+<p class="src">出典: 令和5年度 情報セキュリティマネジメント試験 公開問題 科目A 問4(独立行政法人 情報処理推進機構 IPA)を基に作成。句読点などの表記を改めています。問題は IPA が Web サイトで無料で公開しているものです。 IPA の公開ページ: <a href="https://www.ipa.go.jp/shiken/mondai-kaiotu/sg_fe/koukai/index.html" rel="nofollow">情報セキュリティマネジメント試験 公開問題</a></p>
 <details><summary>正解と解説を見る</summary>
 <p class="ok">正解: エ</p>
-<div class="mine"><h3>解説(セキュ帖)</h3><p>共通鍵暗号は処理が速く、大量のデータの暗号化に向く。公開鍵暗号は遅いので、鍵の受け渡しや署名に使い、本体の暗号化は共通鍵で行う(ハイブリッド暗号)。</p><table><tr><th>ア</th><td>素因数分解の困難さが根拠なのは RSA(公開鍵)。共通鍵暗号(AES など)の根拠ではない。</td></tr><tr><th>イ</th><td>逆。TLS などではセッションごとに共通鍵を作り直す。</td></tr><tr><th>ウ</th><td>AES など共通鍵暗号も標準化されている。</td></tr><tr><th>エ</th><td>正解。共通鍵暗号のほうが高速。</td></tr></table></div>
+<div class="mine"><h3>解説(セキュ帖が独自に作成。IPA の公式の解説ではありません)</h3><p>共通鍵暗号は処理が速く、大量のデータの暗号化に向く。公開鍵暗号は遅いので、鍵の受け渡しや署名に使い、本体の暗号化は共通鍵で行う(ハイブリッド暗号)。</p><table><tr><th>ア</th><td>素因数分解の困難さが根拠なのは RSA(公開鍵)。共通鍵暗号(AES など)の根拠ではない。</td></tr><tr><th>イ</th><td>逆。TLS などではセッションごとに共通鍵を作り直す。</td></tr><tr><th>ウ</th><td>AES など共通鍵暗号も標準化されている。</td></tr><tr><th>エ</th><td>正解。共通鍵暗号のほうが高速。</td></tr></table></div>
 </details>
 
 <p class="meta">この問題の用語: <a href="../g/aes.html">AES</a>、<a href="../g/rsa.html">RSA</a>、<a href="../g/tls.html">TLS</a>、<a href="../g/ga7ca13db.html">暗号化</a>、<a href="../g/g53676823.html">共通鍵暗号方式</a>、<a href="../g/g68caf4eb.html">公開鍵暗号方式</a></p>
 
-<p class="src">出典: 令和5年度 情報セキュリティマネジメント試験 公開問題 科目A 問4(独立行政法人 情報処理推進機構 IPA)を基に作成。句読点などの表記を改めています。問題は IPA が Web サイトで無料で公開しているものです。 IPA の公開ページ: <a href="https://www.ipa.go.jp/shiken/mondai-kaiotu/sg_fe/koukai/index.html" rel="nofollow">情報セキュリティマネジメント試験 公開問題</a></p>
-<h2>同じ分類「情報セキュリティ対策」の問題</h2><ul class="rel"><li><a href="sg-2023r05-05.html">セキュアハッシュ関数 SHA-256 を用いてファイル …</a> <span class="meta">(令和5年度 科目A 問5)</span></li><li><a href="sg-2023r05-07.html">Web アプリケーションにおけるセキュリティ上の脅威とそ…</a> <span class="meta">(令和5年度 科目A 問7)</span></li><li><a href="sg-2024r06-03.html">マルウェアの検出方法のうち、検査対象のプログラムを実行す…</a> <span class="meta">(令和6年度 科目A 問3)</span></li></ul><p class="meta"><a href="../cat/25.html">この分類の問題をすべて見る</a></p>
+<h2>同じ分類「情報セキュリティ対策」の問題</h2><ul class="rel"><li><a href="sg-2023r05-05.html">セキュアハッシュ関数 SHA-256 を用いてファイル …</a> <span class="meta">(令和5年度 情報セキュリティマネジメント試験 公開問題 科目A 問5)</span></li><li><a href="sg-2023r05-07.html">Web アプリケーションにおけるセキュリティ上の脅威とそ…</a> <span class="meta">(令和5年度 情報セキュリティマネジメント試験 公開問題 科目A 問7)</span></li><li><a href="sg-2024r06-03.html">マルウェアの検出方法のうち、検査対象のプログラムを実行す…</a> <span class="meta">(令和6年度 情報セキュリティマネジメント試験 公開問題 科目A 問3)</span></li></ul><p class="meta"><a href="../cat/25.html">この分類の問題をすべて見る</a></p>
 <nav class="pn"><span><a href="sg-2023r05-03.html">← 前の問題</a></span><span><a href="sg-2023r05-05.html">次の問題 →</a></span></nav>
 <p class="app"><a href="../app/index.html">ブラウザで解く「セキュ帖」</a>(登録なし)なら、間違えた問題だけを繰り返し、本番と同じ形式(科目A 48 問+科目B 12 問・120 分)の模擬試験も 1 回無料で解けます。記録はこの端末のブラウザに残ります。</p>
 <footer>セキュ帖は IPA(独立行政法人 情報処理推進機構)とは関係のない個人が作成しています。収録の過去問題は IPA が無料で公開しているもので、解説はセキュ帖が作成したものです。問題の誤りの報告はサポートのページへ<br>
